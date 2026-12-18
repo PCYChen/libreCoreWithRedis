@@ -1,4 +1,4 @@
-package com.library.librecorewithredis.service;
+package com.libray.librecorewithredis.service;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
