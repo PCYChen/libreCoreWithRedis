@@ -1,4 +1,4 @@
-package com.library.librecorewithredis.service;
+package com.libray.librecorewithredis.service;
 
 import com.library.librecorewithredis.dao.BookDao;
 import com.library.librecorewithredis.dto.BookRequest;
