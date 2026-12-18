@@ -1,6 +1,6 @@
 -- Schema inferred from BookDaoImpl SQL (the repo had no DDL).
--- Runs automatically on first MySQL container start via
--- /docker-entrypoint-initdb.d/init.sql (see docker-compose.yml).
+-- Applied by start.sh against the myjdbc database on Linux;
+-- CREATE TABLE IF NOT EXISTS makes it safe to run on every start.
 
 CREATE TABLE IF NOT EXISTS book (
     book_id            INT AUTO_INCREMENT PRIMARY KEY,
